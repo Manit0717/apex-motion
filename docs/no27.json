@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Ten dated visits",
+    "points": 5,
+    "evidence": "Contact sheet with original site links."
+  },
+  {
+    "id": 2,
+    "name": "Matched comparison frames",
+    "points": 5,
+    "evidence": "Three comparisons at the same desktop viewport."
+  },
+  {
+    "id": 3,
+    "name": "Evidence labels",
+    "points": 5,
+    "evidence": "Live and published captures are separated."
+  },
+  {
+    "id": 4,
+    "name": "Limitations",
+    "points": 5,
+    "evidence": "Each partial result states what was missing."
+  },
+  {
+    "id": 5,
+    "name": "Crop and focal point",
+    "points": 5,
+    "evidence": "Door position and the 390 px crop retest."
+  },
+  {
+    "id": 6,
+    "name": "Type and line breaks",
+    "points": 5,
+    "evidence": "Single-line hero and two-line Work heading."
+  },
+  {
+    "id": 7,
+    "name": "Contrast and hierarchy",
+    "points": 5,
+    "evidence": "Header colour pair and opening photo estimate."
+  },
+  {
+    "id": 8,
+    "name": "Equal and unequal grids",
+    "points": 5,
+    "evidence": "620 px pair vs 425 and 863 px tracks."
+  },
+  {
+    "id": 9,
+    "name": "Five-stage inspection",
+    "points": 5,
+    "evidence": "Both strips have five labelled positions."
+  },
+  {
+    "id": 10,
+    "name": "Trigger and travel",
+    "points": 5,
+    "evidence": "Top to 936 px with reveal boundaries."
+  },
+  {
+    "id": 11,
+    "name": "Pause, reverse and skip",
+    "points": 5,
+    "evidence": "Matched captures and fast arrival at the grid."
+  },
+  {
+    "id": 12,
+    "name": "Effects off",
+    "points": 5,
+    "evidence": "Still and Motion compared at 468 px."
+  },
+  {
+    "id": 13,
+    "name": "Open and return",
+    "points": 5,
+    "evidence": "Two selections and Escape in A, B and C."
+  },
+  {
+    "id": 14,
+    "name": "Keyboard focus",
+    "points": 5,
+    "evidence": "Tab through the controls and restore the selected item."
+  },
+  {
+    "id": 15,
+    "name": "Phone and reflow",
+    "points": 2,
+    "evidence": "Narrow widths tested. No physical touch device."
+  },
+  {
+    "id": 16,
+    "name": "Loading and stability",
+    "points": 5,
+    "evidence": "Twelve top-level trials with transfer sizes and CLS."
+  },
+  {
+    "id": 17,
+    "name": "Interaction and frames",
+    "points": 2,
+    "evidence": "Cloud intervals varied widely. No hardware trace or field INP."
+  },
+  {
+    "id": 18,
+    "name": "Runnable variants",
+    "points": 5,
+    "evidence": "Same images, descriptions and destinations."
+  },
+  {
+    "id": 19,
+    "name": "Evidence-led change",
+    "points": 5,
+    "evidence": "The width fit corrects the measured side loss."
+  },
+  {
+    "id": 20,
+    "name": "Repeat comparison",
+    "points": 5,
+    "evidence": "Before and after at 390 px and the halfway point."
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apex Motion"
+  short_description: "Build and review art-directed websites with depth"
+  default_prompt: "Use $apex-motion to improve the visual hierarchy of this page, add one purposeful interaction and test the result at desktop and phone widths."

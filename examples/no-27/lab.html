@@ -1,0 +1,81 @@
+<!doctype html><meta charset="utf-8" /><title>
+  Apex | Preview measurements
+</title>
+<style>
+  body {
+    margin: 0;
+  }
+  iframe {
+    border: none;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+  }
+  pre {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    background: white;
+    font: 14px monospace;
+    padding: 8px;
+  }</style
+><iframe></iframe>
+<pre>Measuring</pre>
+<script>
+  const f = document.querySelector("iframe"),
+    log = document.querySelector("pre"),
+    wait = (t) => new Promise((r) => setTimeout(r, t)),
+    raf = () => new Promise(requestAnimationFrame);
+  async function trial(v, i, key) {
+    let done = new Promise((r) => (f.onload = r));
+    f.src = "index.html?v=" + v + "&bench=" + key;
+    await done;
+    await wait(950);
+    let b = f.contentWindow,
+      d = f.contentDocument,
+      met = b.getMetrics(),
+      bytes = b.performance
+        .getEntriesByType("resource")
+        .filter((x) => x.name.includes("webp"))
+        .map((x) => x.transferSize);
+    let ts = [];
+    let visible = document.visibilityState;
+    for (let n = 0; n <= 12; n++) {
+      ts.push(await raf());
+      b.scrollTo(0, Math.round((n * innerHeight) / 12));
+    }
+    let deltas = ts
+      .slice(1)
+      .map((x, j) => Math.round(x - ts[j]))
+      .sort((a, b) => a - b);
+    d.querySelector("#work").scrollIntoView();
+    await wait(120);
+    await raf();
+    let t = performance.now();
+    d.querySelector(".item").click();
+    await raf();
+    await raf();
+    log.textContent +=
+      "\n" +
+      [
+        v,
+        i,
+        visible,
+        ...met,
+        ...bytes,
+        deltas[5],
+        deltas[11],
+        deltas.filter((n) => n > 25).length,
+        Math.round(performance.now() - t),
+      ].join(" ");
+  }
+  (async () => {
+    let stamp = Date.now();
+    log.textContent =
+      innerWidth + "x" + innerHeight + " | LCP CLS img1 img2 p50 max >25 open";
+    for (let i = 0; i < 4; i++)
+      for (let v of "abc")
+        await trial(v, i + 1, stamp + "-" + v + Math.min(i, 2));
+    log.textContent += "\nDone";
+  })();
+</script>

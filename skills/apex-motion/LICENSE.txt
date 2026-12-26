@@ -1,0 +1,24 @@
+Apex Motion — Personal Use License 1.0
+
+Copyright 2026 Manit0717. All rights reserved except as stated below.
+
+You may download, install and use Apex Motion for your own personal,
+noncommercial projects and learning. You may make private copies and
+adaptations for that purpose. Keep this notice with your copies.
+
+You may display your own personal, noncommercial website created with the
+skill. You may include adapted example code in that site with this notice.
+This permission does not extend to publishing the skill, the example
+bundle, the studies or the supplied image files as your own distribution.
+
+Commercial use, client work, resale, sublicensing and redistribution of the
+materials or modified versions require separate prior permission from the
+rights holder. Request permission through the repository maintainer.
+
+These terms cover only rights the maintainer can grant. They do not limit
+rights granted by applicable law or GitHub's terms for public repositories,
+including viewing and forking on GitHub. Third-party names, trademarks,
+sites and linked material remain subject to their respective terms.
+
+The materials are provided as is, without warranties or guarantees of
+performance, compatibility, design quality or awards.

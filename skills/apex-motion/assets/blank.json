@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Ten dated visits",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 2,
+    "name": "Matched comparison frames",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 3,
+    "name": "Evidence labels",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 4,
+    "name": "Limitations",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 5,
+    "name": "Crop and focal point",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 6,
+    "name": "Type and line breaks",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 7,
+    "name": "Contrast and hierarchy",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 8,
+    "name": "Equal and unequal grids",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 9,
+    "name": "Five-stage inspection",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 10,
+    "name": "Trigger and travel",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 11,
+    "name": "Pause, reverse and skip",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 12,
+    "name": "Effects off",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 13,
+    "name": "Open and return",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 14,
+    "name": "Keyboard focus",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 15,
+    "name": "Phone and reflow",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 16,
+    "name": "Loading and stability",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 17,
+    "name": "Interaction and frames",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 18,
+    "name": "Runnable variants",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 19,
+    "name": "Evidence-led change",
+    "points": 0,
+    "evidence": ""
+  },
+  {
+    "id": 20,
+    "name": "Repeat comparison",
+    "points": 0,
+    "evidence": ""
+  }
+]

@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8" /><title>Layout preview</title>
+<style>
+  body {
+    margin: 0;
+  }
+  iframe {
+    border: none;
+    display: block;
+    transform-origin: 0 0;
+  }
+  pre {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    background: white;
+    max-width: 100%;
+    font: 12px monospace;
+  }</style
+><iframe></iframe>
+<pre></pre>
+<script>
+  let q = new URLSearchParams(location.search),
+    f = document.querySelector("iframe"),
+    w = +(q.get("w") || 390),
+    h = +(q.get("h") || 844);
+  f.width = w;
+  f.height = h;
+  f.style.transform =
+    "scale(" + Math.min(1, innerWidth / w, innerHeight / h) + ")";
+  f.onload = () => {
+    let d = f.contentDocument,
+      b = f.contentWindow;
+    if (q.has("work")) d.querySelector("#work").scrollIntoView();
+    if (q.has("open")) d.querySelector(".item").click();
+    setTimeout(() => {
+      let m = d.querySelector(".visual"),
+        img = d.querySelector(".wide"),
+        s = b.getComputedStyle(img),
+        ar = img.naturalWidth / img.naturalHeight;
+      let cover =
+        s.objectFit === "cover"
+          ? Math.max(0, (img.clientHeight * ar - img.clientWidth) / 2)
+          : 0;
+      document.querySelector("pre").textContent = JSON.stringify({
+        width: d.documentElement.scrollWidth,
+        height: h,
+        frame: [img.clientWidth, img.clientHeight],
+        crop: Math.round(cover),
+        heading: d.querySelector("h1").getBoundingClientRect().height,
+        buttons: [...d.querySelectorAll("a,button")].map((x) => [
+          x.offsetWidth,
+          x.offsetHeight,
+        ]),
+      });
+    }, 250);
+  };
+  f.src = "index.html?v=" + (q.get("v") || "c");
+</script>

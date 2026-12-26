@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>No. 27 — Apex Editions</title>
+    <link rel="stylesheet" href="main.css" />
+    <script>
+      let query = new URLSearchParams(location.search),
+        mode = ["a", "b", "c"].includes(query.get("v")) ? query.get("v") : "c";
+      document.documentElement.className = mode;
+      if (query.has("bench")) {
+        let lcp = 0,
+          cls = 0,
+          worst = 0,
+          start = -1,
+          last = -1;
+        new PerformanceObserver((list) => {
+          for (let e of list.getEntries()) lcp = e.startTime;
+        }).observe({ type: "largest-contentful-paint", buffered: true });
+        new PerformanceObserver((list) => {
+          for (let e of list.getEntries())
+            if (!e.hadRecentInput) {
+              if (
+                start < 0 ||
+                e.startTime - start > 5000 ||
+                e.startTime - last > 1000
+              ) {
+                cls = 0;
+                start = e.startTime;
+              }
+              last = e.startTime;
+              cls += e.value;
+              worst = Math.max(worst, cls);
+            }
+        }).observe({ type: "layout-shift", buffered: true });
+        window.getMetrics = () => [Math.round(lcp), worst.toFixed(4)];
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <a href="#top" class="logo" aria-label="Apex Editions, back to top"
+        ><svg width="99" height="29" viewBox="0 0 112 32" aria-hidden="true">
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M0 31 19 1H32L31 31H21L22 26H13L10 31ZM17 19H22L23 9ZM33 31 41 1H59Q66 1 64 9L62 16Q61 21 53 21H45L42 31ZM47 14H53L55 8H49ZM60 31 68 1H89L87 8H75L74 12H85L83 19H72L71 24H83L81 31ZM81 31 94 15 90 1H100L101 9L107 1H117L104 16L109 31H99L97 22L91 31Z"
+          /></svg
+        ><span>EDITIONS</span></a
+      >
+      <nav aria-label="Compare designs">
+        <a href="?v=a">Template</a><a href="?v=b">Still</a
+        ><a href="?v=c">Motion</a>
+      </nav>
+      <a
+        class="report"
+        href="https://github.com/Manit0717/Skills/blob/main/docs/experiment.md"
+        >Research <span>↗</span></a
+      >
+    </header>
+    <main id="top">
+      <section id="track" aria-label="No. 27 photo essay">
+        <div class="scene">
+          <div class="visual">
+            <img
+              class="wide"
+              alt="A red prototype racing car, number 27, in profile on the straight"
+              width="1536"
+              height="1024"
+              fetchpriority="high"
+            /><img class="tight" alt="" width="1254" height="1254" />
+          </div>
+          <div class="title">
+            <h1>No. 27</h1>
+            <div class="credit">Apex Editions <br />Motorsport studies</div>
+          </div>
+          <div class="base">
+            <div class="indicator">
+              <span class="ticks"></span><span class="frame">01 / 02</span>
+            </div>
+            <div class="actions">
+              <a href="#work">View series <b>↓</b></a
+              ><button class="listMode">Index <b>☰</b></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="line">
+          <h2>The series <sup>(02)</sup></h2>
+          <button class="listMode">Index <b>☰</b></button>
+        </div>
+        <div class="grid">
+          <button class="item">
+            <img
+              alt="Full profile of the red car"
+              width="1536"
+              height="1024"
+            /><span><small>01</small>On the straight<i>↗</i></span>
+          </button>
+          <button class="item">
+            <img
+              alt="Sunlight on the number painted on the door"
+              width="1254"
+              height="1254"
+            /><span><small>02</small>In the pits<i>↗</i></span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Concept portfolio · AI-generated images</span
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog aria-labelledby="project">
+      <div class="bar">
+        <span>Apex Editions / No. 27</span
+        ><button id="close" autofocus>Close ×</button>
+      </div>
+      <img alt="" />
+      <article>
+        <h2 id="project"></h2>
+        <p></p>
+      </article>
+    </dialog>
+    <script src="main.js"></script>
+  </body>
+</html>
