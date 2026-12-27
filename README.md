@@ -11,7 +11,7 @@
 
 **Apex Motion** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
 
-**[Official Apex Motion website](https://manit0717.github.io/apex-motion/)** · Explore the interactive research preview and install the skill.
+**[Official Apex Motion website](https://manit0717.github.io/apex-motion/)** · Explore the scroll demo or [calculate how much of a hero image a mobile screen will crop](https://manit0717.github.io/apex-motion/3d-website-research.html).
 
 Start with the [3D website research guide](docs/3d-website-research.md) for the methodology, technology selection, scroll animation tests and a reproducible case study.
 

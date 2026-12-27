@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile image crop calculator for CSS cover | Apex Motion</title>
+<meta name="description" content="Calculate how much of a centered hero image CSS object-fit: cover cuts off. Compare real mobile screenshots from the Apex Motion 3D website research project.">
+<link rel="canonical" href="https://manit0717.github.io/apex-motion/3d-website-research.html">
+<meta property="og:title" content="Will the whole car fit? A mobile crop calculator by Apex Motion">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://manit0717.github.io/apex-motion/3d-website-research.html">
+<meta property="og:image" content="https://manit0717.github.io/apex-motion/media/m0.webp">
+<style>
+
+:root{color-scheme:dark;--bg:#101311;--fg:#f4f1e9;--muted:#b5bcb4;--line:#454e45;--accent:#f2a990}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,sans-serif}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:5px}img{max-width:100%;display:block}header,main,footer{max-width:1440px;margin:auto;padding-inline:clamp(20px,5vw,78px)}header{min-height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.13em;text-decoration:none}.nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.nav a{text-decoration:none;font-size:14px}section{padding-block:clamp(50px,8vw,110px);border-bottom:1px solid var(--line)}
+main{max-width:1080px}section{padding-block:clamp(36px,5vw,70px)}
+h1,h2{line-height:1.02;letter-spacing:-.055em;margin:.4em 0;font-size:clamp(36px,6vw,74px);text-wrap:balance}h2{font-size:clamp(29px,4vw,51px)}
+p{max-width:64ch;color:var(--muted);font-size:clamp(16px,1.7vw,20px)}
+.kicker,output{color:var(--accent);font-weight:700}.kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.fields,.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+input,select{display:block;min-width:0;width:100%;margin-top:5px;border:1px solid var(--line);border-radius:5px;background:#101311;color:inherit;font:inherit;padding:10px}
+.lab{padding:clamp(15px,3vw,30px);background:#1a201b;border-radius:12px;margin:28px 0}
+output{display:block;font-size:clamp(18px,2.5vw,27px);margin-top:24px;font-variant-numeric:tabular-nums}
+figure{margin:0}figure img{width:100%;height:auto;border-radius:6px}figcaption{padding:10px 0;color:var(--muted)}
+.shots{max-width:690px;margin:32px auto}footer{padding-block:34px}code{overflow-wrap:anywhere}
+@media(max-width:540px){header{padding-block:20px;gap:12px}.fields{grid-template-columns:1fr}.nav{gap:14px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">APEX MOTION</a><nav class="nav"><a href="./#experiment">Scroll demo</a><a href="https://github.com/Manit0717/apex-motion">GitHub ↗</a></nav></header>
+<main>
+<section>
+<div class="kicker">3D website research / No. 27</div>
+<h1>Will the whole car fit?</h1>
+<p>Our desktop animation starts with the whole car and zooms in on its number. On a phone, the first frame already looked like a close-up. Use this calculator to see how much of a centered image <code>object-fit: cover</code> hides before the animation starts.</p>
+<div class="lab">
+<div class="fields">
+<label>Frame width in CSS pixels<input id="w" type="number" value="375" min="1" max="20000" inputmode="numeric"></label>
+<label>Frame height in CSS pixels<input id="h" type="number" value="744" min="1" max="20000" inputmode="numeric"></label>
+<label>Source image ratio<select id="ratio"><option>3:2</option><option>16:9</option><option>4:3</option><option>1:1</option><option>4:5</option><option>9:16</option></select></label>
+</div>
+<output for="w h ratio" id="crop" aria-live="polite">370.5 px off each side · 33.6% of the image visible</output>
+<noscript>Enable JavaScript to recalculate. The example below works without it.</noscript>
+</div>
+<p>Measure the image container after layout. In our 390 × 844 browser preview, the scrollbar and page layout left a 375 × 744 frame. A 3:2 image scaled to 744 pixels high needs 1,116 pixels of width. Centering it removes (1,116 − 375) ÷ 2 = 370.5 pixels from each side.</p>
+</section>
+<section>
+<h2>Keep the silhouette in frame</h2>
+<p>We fitted the image to the frame’s width on narrow screens. For a fixed box, <code>object-fit: contain</code> also keeps the whole image visible. Use the spare space for the title or a background that matches the scene.</p>
+<div class="shots">
+<figure><img src="media/before27.webp" width="390" height="844" alt="The nose and rear of the race car are cut off in a portrait layout"><figcaption>Before · centered cover</figcaption></figure>
+<figure><img src="media/after27.webp" width="390" height="844" alt="The revised layout shows the full car at the same viewport size"><figcaption>After · fitted to width</figcaption></figure>
+</div>
+<p>To repeat the test, pause at 0%, 25%, 50%, 75% and 100% of the scroll. Check that the number stays visible, reverse to the opening frame and try reduced motion. These screenshots document a browser preview. They don’t measure how visitors respond.</p>
+<p><a href="./#experiment">Compare the five frames</a> · <a href="https://github.com/Manit0717/apex-motion/blob/main/docs/experiment.md">Read the measurements on GitHub</a></p>
+</section>
+</main>
+<footer><a href="https://github.com/Manit0717/apex-motion">Apex Motion on GitHub · Manit0717/apex-motion ↗</a></footer>
+<script>
+function calculate(width,height,ratio){
+  const scaleWidth=Math.max(width,height*ratio);
+  const scaleHeight=Math.max(height,width/ratio);
+  const visible=100*width*height/(scaleWidth*scaleHeight);
+  const side=(scaleWidth-width)/2, vertical=(scaleHeight-height)/2;
+  const crop=side>0.00001?side.toFixed(1)+' px off each side':vertical>0.00001?vertical.toFixed(1)+' px off top and bottom':'No crop';
+  return crop+' · '+visible.toFixed(1)+'% of the image visible';
+}
+const w=document.querySelector('#w'),h=document.querySelector('#h'),ratio=document.querySelector('#ratio'),result=document.querySelector('#crop');
+function update(){
+  const [x,y]=ratio.value.split(':').map(Number);
+  result.textContent=[w,h].every(field=>field.value && field.validity.valid)
+    ?calculate(w.valueAsNumber,h.valueAsNumber,x/y):'Enter whole numbers from 1 to 20,000.';
+}
+for(const field of [w,h,ratio]) field.addEventListener('input',update);
+update();
+</script>
+</body>
+</html>
