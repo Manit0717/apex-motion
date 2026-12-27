@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/media/apex-motion.webp" width="100%" alt="Apex Motion — a red number 27 prototype racing car on a sunlit track">
+  <a href="https://manit0717.github.io/apex-motion/no-27/"><img src="docs/media/apex-motion.webp" width="100%" alt="Apex Motion — a red number 27 prototype racing car on a sunlit track. Open the live demo."></a>
 </p>
 
 <p align="center">
-  <strong>One coding-agent skill for art direction, 3D depth and scroll storytelling.</strong><br>
-  <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
+  <strong>Two images. Three layouts. Scroll from the whole car to the paint on the door.</strong><br>
+  <a href="https://manit0717.github.io/apex-motion/no-27/">Try the live demo</a> · <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
 </p>
 
 # Apex Motion — 3D Website Research & AI Coding Agent Skill
@@ -81,6 +81,8 @@ The instructions need no API key. The optional scoring script uses Node.js built
 
 ## Move through the scene
 
+**Try No. 27 in your browser** · [Template](https://manit0717.github.io/apex-motion/no-27/?v=a) · [Still](https://manit0717.github.io/apex-motion/no-27/?v=b) · [Motion](https://manit0717.github.io/apex-motion/no-27/?v=c)
+
 **No. 27** uses two still images. The door number becomes the window into the second shot. Click any frame to inspect it.
 
 | Start | 25% | 50% | 75% | End |
@@ -89,7 +91,7 @@ The instructions need no API key. The optional scoring script uses Node.js built
 
 [Download the interactive demo](https://github.com/Manit0717/apex-motion/archive/refs/heads/main.zip) · [Browse the source](examples/no-27/) · [Read the measurements](docs/experiment.md)
 
-Extract the ZIP and open `examples/no-27/index.html`. Switch between **Template**, **Still** and **Motion**. Try the index, reverse the scroll, open a project and press Escape. The demo runs locally with no build step.
+To run it offline, extract the ZIP and open `examples/no-27/index.html`. Switch between **Template**, **Still** and **Motion**. Try the index, reverse the scroll, open a project and press Escape. The demo runs locally with no build step.
 
 <details>
 <summary><strong>A / Template</strong> · best for immediately comparing choices</summary>
