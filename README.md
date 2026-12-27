@@ -11,6 +11,8 @@
 
 **Apex Motion** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
 
+**[Official Apex Motion website](https://manit0717.github.io/apex-motion/)** · Explore the interactive research preview and install the skill.
+
 Start with the [3D website research guide](docs/3d-website-research.md) for the methodology, technology selection, scroll animation tests and a reproducible case study.
 
 **17 reference sites** · **50 design comparisons** · **3 runnable layouts** · **20 review checks**
@@ -22,7 +24,7 @@ Start with the [3D website research guide](docs/3d-website-research.md) for the 
 From your project folder, run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js and Git installed.
 
 ```sh
-npx skills add Manit0717/Skills --skill apex-motion
+npx skills add Manit0717/apex-motion --skill apex-motion
 ```
 
 Choose your coding agent and installation scope. Start a fresh agent session and ask it to use **apex-motion**.
@@ -33,10 +35,10 @@ Choose your coding agent and installation scope. Start a fresh agent session and
 Run the line for your agent. Add `-g` for a user-wide installation.
 
 ```sh
-npx skills add Manit0717/Skills --skill apex-motion -a codex
-npx skills add Manit0717/Skills --skill apex-motion -a claude-code
-npx skills add Manit0717/Skills --skill apex-motion -a gemini-cli
-npx skills add Manit0717/Skills --skill apex-motion -a opencode
+npx skills add Manit0717/apex-motion --skill apex-motion -a codex
+npx skills add Manit0717/apex-motion --skill apex-motion -a claude-code
+npx skills add Manit0717/apex-motion --skill apex-motion -a gemini-cli
+npx skills add Manit0717/apex-motion --skill apex-motion -a opencode
 ```
 
 Check with `npx skills list`. To remove a project installation use `npx skills remove apex-motion`. Match the same scope when removing a global installation.
@@ -46,7 +48,7 @@ Check with `npx skills list`. To remove a project installation use `npx skills r
 <details>
 <summary><strong>Install by hand or inspect before installing</strong></summary>
 
-[Download the repository](https://github.com/Manit0717/Skills/archive/refs/heads/main.zip). Copy the complete [apex-motion folder](skills/apex-motion/) into your agent's skills directory. Keep the references, assets and scripts beside SKILL.md. In a project, use `.agents/skills/apex-motion/` for agents that support the shared path or `.claude/skills/apex-motion/` for Claude Code.
+[Download the repository](https://github.com/Manit0717/apex-motion/archive/refs/heads/main.zip). Copy the complete [apex-motion folder](skills/apex-motion/) into your agent's skills directory. Keep the references, assets and scripts beside SKILL.md. In a project, use `.agents/skills/apex-motion/` for agents that support the shared path or `.claude/skills/apex-motion/` for Claude Code.
 
 The instructions need no API key. The optional scoring script uses Node.js built-ins. Your chosen agent, browser and image tools have their own requirements.
 
@@ -85,7 +87,7 @@ The instructions need no API key. The optional scoring script uses Node.js built
 | :---: | :---: | :---: | :---: | :---: |
 | [![The complete car](docs/media/m0.webp)](docs/media/m0.webp) | [![The title clears](docs/media/m1.webp)](docs/media/m1.webp) | [![The number opens](docs/media/m2.webp)](docs/media/m2.webp) | [![The paint comes into focus](docs/media/m3.webp)](docs/media/m3.webp) | [![Detail of the racing number](docs/media/m4.webp)](docs/media/m4.webp) |
 
-[Download the interactive demo](https://github.com/Manit0717/Skills/archive/refs/heads/main.zip) · [Browse the source](examples/no-27/) · [Read the measurements](docs/experiment.md)
+[Download the interactive demo](https://github.com/Manit0717/apex-motion/archive/refs/heads/main.zip) · [Browse the source](examples/no-27/) · [Read the measurements](docs/experiment.md)
 
 Extract the ZIP and open `examples/no-27/index.html`. Switch between **Template**, **Still** and **Motion**. Try the index, reverse the scroll, open a project and press Escape. The demo runs locally with no build step.
 
@@ -157,6 +159,6 @@ It is free to install for personal, noncommercial use under the [license](LICENS
 
 ---
 
-Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/Skills/issues/new/choose)
+Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/apex-motion/issues/new/choose)
 
 Independent project. The referenced studios and awards organisations have no implied affiliation. An award depends on the work and the jury.
