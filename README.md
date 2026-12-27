@@ -7,9 +7,11 @@
   <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
 </p>
 
-# Apex Motion
+# Apex Motion — 3D Website Research & AI Coding Agent Skill
 
-Build professional, 3D-style websites with techniques drawn from award-winning sites and creative studios. Apex Motion gives your coding agent a practical way to study a reference, design an original page, add a purposeful transition and test what visitors actually see.
+**Apex Motion** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
+
+Start with the [3D website research guide](docs/3d-website-research.md) for the methodology, technology selection, scroll animation tests and a reproducible case study.
 
 **17 reference sites** · **50 design comparisons** · **3 runnable layouts** · **20 review checks**
 
@@ -122,10 +124,11 @@ A centred cover crop lost 370.5 CSS pixels from each side of the scaled photo. F
 
 </details>
 
-## Explore the research
+## 3D website design research & examples
 
 | Start here | What you get |
 | --- | --- |
+| [3D website research guide](docs/3d-website-research.md) | How to choose motion techniques, study professional references and evaluate an interactive website |
 | [Immersive websites](skills/apex-motion/references/immersive.md) | Ten original references compared with generic templates across five design decisions each |
 | [Portfolios and collections](skills/apex-motion/references/portfolio.md) | Ten follow-up records with measurements and limitations. Three sites overlap with the first set |
 | [Motion recipes](skills/apex-motion/references/motion.md) | CSS perspective, focal-point reveals and a real 3D fallback strategy |
@@ -133,6 +136,24 @@ A centred cover crop lost 370.5 CSS pixels from each side of the scaled photo. F
 | [No. 27 results](docs/experiment.md) | Crop corrections, raw lab samples and the provisional research score |
 
 Run `node --test` from the repository root to check the package. Run `node skills/apex-motion/scripts/score.mjs docs/no27.json` to reproduce the study’s **94/100 research coverage** result. Physical touch and hardware frame timing remain open. The number measures recorded evidence. Design quality still requires human review.
+
+## Frequently asked questions
+
+### What is Apex Motion?
+
+A personal-use research toolkit and AI agent skill for developing original, visually polished websites. Its documentation connects design decisions with measured examples rather than promising an award.
+
+### Can I build a 3D website without a 3D model?
+
+Yes. The included [No. 27 demonstration](examples/no-27/) uses native scrolling, CSS perspective and layered still images to create a depth effect. A freely movable 3D viewpoint may require a real-time graphics engine. The [research guide](docs/3d-website-research.md#choose-a-technique-for-the-intended-experience) explains when to use each approach.
+
+### What was actually tested?
+
+The [No. 27 case study](docs/experiment.md) documents viewport previews, scroll reversal, cropping corrections and selected keyboard interactions. It separates measured lab evidence from unverified physical-device and hardware behavior. The 94/100 result describes research coverage, not an award or a universal quality score.
+
+### Is the skill free and open source?
+
+It is free to install for personal, noncommercial use under the [license](LICENSE). The public source is available for inspection; commercial and client use are not included in the license.
 
 ---
 
