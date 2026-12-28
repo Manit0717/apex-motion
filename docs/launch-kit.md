@@ -88,10 +88,13 @@ Apex Motion is free for personal, noncommercial projects. Commercial and client 
 | --- | --- |
 | GitHub README and project website | Demo links published |
 | GitHub Pages No. 27 demo | Deployment succeeded on 27 December 2026 |
-| GitHub Release | Announcement prepared, release not published |
-| OpenAgentSkill | Candidate researched, submission not sent |
+| GitHub Release | [v1.0.0 published](https://github.com/Manit0717/apex-motion/releases/tag/v1.0.0) on 28 December 2026 |
+| OpenAgentSkill | Submissions remained closed on 28 December 2026 |
+| askill | [Public listing verified](https://askill.sh/skills/gh/Manit0717/apex-motion/@apex-motion) on 28 December 2026, with a repository backlink |
 | Developer communities | Drafts prepared, posts not sent |
 
 Before sending a community post, check that community's current rules and use the appropriate showcase category. Keep the technical explanation and ask a specific question. Respect the project's personal-use license in every listing.
 
-Use actual views, unique visitors, clones and referrers from GitHub Traffic to evaluate response. A submitted directory entry is pending until the directory confirms publication. No external backlinks or traffic gains are claimed by this document.
+Use actual views, unique visitors, clones and referrers from GitHub Traffic to evaluate response. A submitted directory entry is pending until the directory confirms publication. The askill repository backlink is verified. No traffic gains have been verified. Its license metadata shows unknown despite including LICENSE.txt. The repository personal-use license remains authoritative. Do not treat its download counter as verified usage.
+
+Google accepted the No. 27 demo indexing request on 28 December 2026. Indexing remains pending. The sitemap report still showed Couldn’t fetch on that date.
