@@ -1,23 +1,26 @@
 <p align="center">
-  <a href="https://manit0717.github.io/frame-to-flow/no-27/"><img src="docs/media/apex-motion.webp" width="100%" alt="Frame to Flow — a red number 27 prototype racing car on a sunlit track. Open the live demo."></a>
+  <a href="https://manit0717.github.io/frame-to-flow/no-27/"><img src="docs/media/apex-motion.webp" width="100%" alt="Frame to Flow No. 27 demo — an AI-generated red prototype racing car"></a>
 </p>
 
-<p align="center">
-  <strong>Two images. Three layouts. Scroll from the whole car to the paint on the door.</strong><br>
-  <a href="https://manit0717.github.io/frame-to-flow/no-27/">Try the live demo</a> · <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
-</p>
+# Frame to Flow
 
-# Frame to Flow — 3D Website Research & AI Coding Agent Skill
+**Explore a CSS scroll transition from a full racing car to the paint on its door.** Compare three layouts using the same two images, then inspect the source and mobile framing tests.
 
-**Frame to Flow** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
+[**Try the live demo →**](https://manit0717.github.io/frame-to-flow/no-27/) · [Project website](https://manit0717.github.io/frame-to-flow/) · [Research and measurements](docs/experiment.md)
 
-**[Official Frame to Flow website](https://manit0717.github.io/frame-to-flow/)** · Explore the scroll demo or [calculate how much of a hero image a mobile screen will crop](https://manit0717.github.io/frame-to-flow/3d-website-research.html).
+## What you can use
 
-Start with the [3D website research guide](docs/3d-website-research.md) for the methodology, technology selection, scroll animation tests and a reproducible case study.
+- **Browser demo** — switch between Template, Still and Motion. The example uses native scrolling and CSS perspective.
+- **Coding-agent skill** — a reusable design review workflow for Codex, Claude Code, Gemini CLI and OpenCode.
+- **Research guide** — 17 reference sites, 50 design comparisons and 20 review checks, with documented limitations.
 
-**17 reference sites** · **50 design comparisons** · **3 runnable layouts** · **20 review checks**
+```sh
+npx skills add Manit0717/frame-to-flow --skill apex-motion
+```
 
-**[Personal use only](LICENSE)** · Free to install for personal, noncommercial work. Commercial and client use require separate permission.
+The skill keeps the identifier `apex-motion` for compatibility. Requires Node.js and Git. Free for personal, noncommercial use under [LICENSE](LICENSE).
+
+If the demo or skill helps your work, consider starring the repository. For a specific improvement, [open an issue](https://github.com/Manit0717/frame-to-flow/issues/new/choose).
 
 ## Install
 
@@ -161,6 +164,6 @@ It is free to install for personal, noncommercial use under the [license](LICENS
 
 ---
 
-Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/frame-to-flow/issues/new/choose)
+[Share kit](docs/share-kit.md) · Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/frame-to-flow/issues/new/choose)
 
 Independent project. The referenced studios and awards organisations have no implied affiliation. An award depends on the work and the jury.
