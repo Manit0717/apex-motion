@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="https://manit0717.github.io/apex-motion/no-27/"><img src="docs/media/apex-motion.webp" width="100%" alt="Apex Motion — a red number 27 prototype racing car on a sunlit track. Open the live demo."></a>
+  <a href="https://manit0717.github.io/frame-to-flow/no-27/"><img src="docs/media/apex-motion.webp" width="100%" alt="Frame to Flow — a red number 27 prototype racing car on a sunlit track. Open the live demo."></a>
 </p>
 
 <p align="center">
   <strong>Two images. Three layouts. Scroll from the whole car to the paint on the door.</strong><br>
-  <a href="https://manit0717.github.io/apex-motion/no-27/">Try the live demo</a> · <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
+  <a href="https://manit0717.github.io/frame-to-flow/no-27/">Try the live demo</a> · <a href="#install">Install</a> · <a href="#direct-your-agent">Prompts</a> · <a href="#move-through-the-scene">Frame explorer</a> · <a href="docs/experiment.md">Case study</a> · <a href="skills/apex-motion/SKILL.md">Read the skill</a>
 </p>
 
-# Apex Motion — 3D Website Research & AI Coding Agent Skill
+# Frame to Flow — 3D Website Research & AI Coding Agent Skill
 
-**Apex Motion** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
+**Frame to Flow** is an independent 3D website research repository and installable AI coding-agent skill by [@Manit0717](https://github.com/Manit0717). Build interactive, immersive websites using original art direction, CSS perspective, scroll-driven animation and evidence from professional design references. The skill helps Codex, Claude Code, Gemini CLI and OpenCode compare rendered websites, improve responsive layouts and test what visitors actually see.
 
-**[Official Apex Motion website](https://manit0717.github.io/apex-motion/)** · Explore the scroll demo or [calculate how much of a hero image a mobile screen will crop](https://manit0717.github.io/apex-motion/3d-website-research.html).
+**[Official Frame to Flow website](https://manit0717.github.io/frame-to-flow/)** · Explore the scroll demo or [calculate how much of a hero image a mobile screen will crop](https://manit0717.github.io/frame-to-flow/3d-website-research.html).
 
 Start with the [3D website research guide](docs/3d-website-research.md) for the methodology, technology selection, scroll animation tests and a reproducible case study.
 
@@ -24,7 +24,7 @@ Start with the [3D website research guide](docs/3d-website-research.md) for the 
 From your project folder, run the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js and Git installed.
 
 ```sh
-npx skills add Manit0717/apex-motion --skill apex-motion
+npx skills add Manit0717/frame-to-flow --skill apex-motion
 ```
 
 Choose your coding agent and installation scope. Start a fresh agent session and ask it to use **apex-motion**.
@@ -35,10 +35,10 @@ Choose your coding agent and installation scope. Start a fresh agent session and
 Run the line for your agent. Add `-g` for a user-wide installation.
 
 ```sh
-npx skills add Manit0717/apex-motion --skill apex-motion -a codex
-npx skills add Manit0717/apex-motion --skill apex-motion -a claude-code
-npx skills add Manit0717/apex-motion --skill apex-motion -a gemini-cli
-npx skills add Manit0717/apex-motion --skill apex-motion -a opencode
+npx skills add Manit0717/frame-to-flow --skill apex-motion -a codex
+npx skills add Manit0717/frame-to-flow --skill apex-motion -a claude-code
+npx skills add Manit0717/frame-to-flow --skill apex-motion -a gemini-cli
+npx skills add Manit0717/frame-to-flow --skill apex-motion -a opencode
 ```
 
 Check with `npx skills list`. To remove a project installation use `npx skills remove apex-motion`. Match the same scope when removing a global installation.
@@ -48,7 +48,7 @@ Check with `npx skills list`. To remove a project installation use `npx skills r
 <details>
 <summary><strong>Install by hand or inspect before installing</strong></summary>
 
-[Download the repository](https://github.com/Manit0717/apex-motion/archive/refs/heads/main.zip). Copy the complete [apex-motion folder](skills/apex-motion/) into your agent's skills directory. Keep the references, assets and scripts beside SKILL.md. In a project, use `.agents/skills/apex-motion/` for agents that support the shared path or `.claude/skills/apex-motion/` for Claude Code.
+[Download the repository](https://github.com/Manit0717/frame-to-flow/archive/refs/heads/main.zip). Copy the complete [apex-motion folder](skills/apex-motion/) into your agent's skills directory. Keep the references, assets and scripts beside SKILL.md. In a project, use `.agents/skills/apex-motion/` for agents that support the shared path or `.claude/skills/apex-motion/` for Claude Code.
 
 The instructions need no API key. The optional scoring script uses Node.js built-ins. Your chosen agent, browser and image tools have their own requirements.
 
@@ -81,7 +81,7 @@ The instructions need no API key. The optional scoring script uses Node.js built
 
 ## Move through the scene
 
-**Try No. 27 in your browser** · [Template](https://manit0717.github.io/apex-motion/no-27/?v=a) · [Still](https://manit0717.github.io/apex-motion/no-27/?v=b) · [Motion](https://manit0717.github.io/apex-motion/no-27/?v=c)
+**Try No. 27 in your browser** · [Template](https://manit0717.github.io/frame-to-flow/no-27/?v=a) · [Still](https://manit0717.github.io/frame-to-flow/no-27/?v=b) · [Motion](https://manit0717.github.io/frame-to-flow/no-27/?v=c)
 
 **No. 27** uses two still images. The door number becomes the window into the second shot. Click any frame to inspect it.
 
@@ -89,7 +89,7 @@ The instructions need no API key. The optional scoring script uses Node.js built
 | :---: | :---: | :---: | :---: | :---: |
 | [![The complete car](docs/media/m0.webp)](docs/media/m0.webp) | [![The title clears](docs/media/m1.webp)](docs/media/m1.webp) | [![The number opens](docs/media/m2.webp)](docs/media/m2.webp) | [![The paint comes into focus](docs/media/m3.webp)](docs/media/m3.webp) | [![Detail of the racing number](docs/media/m4.webp)](docs/media/m4.webp) |
 
-[Download the interactive demo](https://github.com/Manit0717/apex-motion/archive/refs/heads/main.zip) · [Browse the source](examples/no-27/) · [Read the measurements](docs/experiment.md)
+[Download the interactive demo](https://github.com/Manit0717/frame-to-flow/archive/refs/heads/main.zip) · [Browse the source](examples/no-27/) · [Read the measurements](docs/experiment.md)
 
 To run it offline, extract the ZIP and open `examples/no-27/index.html`. Switch between **Template**, **Still** and **Motion**. Try the index, reverse the scroll, open a project and press Escape. The demo runs locally with no build step.
 
@@ -143,7 +143,7 @@ Run `node --test` from the repository root to check the package. Run `node skill
 
 ## Frequently asked questions
 
-### What is Apex Motion?
+### What is Frame to Flow?
 
 A personal-use research toolkit and AI agent skill for developing original, visually polished websites. Its documentation connects design decisions with measured examples rather than promising an award.
 
@@ -161,6 +161,6 @@ It is free to install for personal, noncommercial use under the [license](LICENS
 
 ---
 
-Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/apex-motion/issues/new/choose)
+Made by [@Manit0717](https://github.com/Manit0717) · [Contribute](CONTRIBUTING.md) · [Image credits](docs/credits.md) · [Report an issue](https://github.com/Manit0717/frame-to-flow/issues/new/choose)
 
 Independent project. The referenced studios and awards organisations have no implied affiliation. An award depends on the work and the jury.

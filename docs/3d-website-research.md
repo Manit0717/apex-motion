@@ -1,6 +1,6 @@
-# 3D Website Research Guide | Apex Motion
+# 3D Website Research Guide | Frame to Flow
 
-[Apex Motion repository](../README.md) · [Install the AI coding-agent skill](../README.md#install) · [Run the No. 27 experiment](../examples/no-27/)
+[Frame to Flow repository](../README.md) · [Install the AI coding-agent skill](../README.md#install) · [Run the No. 27 experiment](../examples/no-27/)
 
 A practical guide to researching and building immersive, interactive websites. It explains how to evaluate professional examples, choose an appropriate 3D technique, and measure the result without mistaking visual polish for usability.
 
@@ -63,11 +63,11 @@ Further technical reading: [MDN CSS perspective](https://developer.mozilla.org/e
 With Node.js and Git installed, run:
 
 ```sh
-npx skills add Manit0717/apex-motion --skill apex-motion
+npx skills add Manit0717/frame-to-flow --skill apex-motion
 ```
 
-Ask the agent to use Apex Motion to compare your rendered website against two relevant professional references, correct the most significant issue, and report the actual before/after evidence. The skill is an instruction package, not an AI model or a hosted website builder.
+Ask the agent to use Frame to Flow to compare your rendered website against two relevant professional references, correct the most significant issue, and report the actual before/after evidence. The skill is an instruction package, not an AI model or a hosted website builder.
 
 ## Scope and attribution
 
-Maintained by [@Manit0717](https://github.com/Manit0717). The [source skill](../skills/apex-motion/SKILL.md), reference notes, original demo, review criteria and [image credits](credits.md) are available for inspection. Report reproducible errors through [GitHub issues](https://github.com/Manit0717/apex-motion/issues). Installation and personal noncommercial use are permitted under the [repository license](../LICENSE); commercial use requires separate permission.
+Maintained by [@Manit0717](https://github.com/Manit0717). The [source skill](../skills/apex-motion/SKILL.md), reference notes, original demo, review criteria and [image credits](credits.md) are available for inspection. Report reproducible errors through [GitHub issues](https://github.com/Manit0717/frame-to-flow/issues). Installation and personal noncommercial use are permitted under the [repository license](../LICENSE); commercial use requires separate permission.

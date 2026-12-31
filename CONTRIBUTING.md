@@ -1,4 +1,4 @@
-# Contributing to Apex Motion
+# Contributing to Frame to Flow
 
 Start with a task someone can repeat. Include the page, viewport, input and what went wrong. Share only images and source you have permission to publish. Keep account details, private URLs and credentials out of reports.
 
